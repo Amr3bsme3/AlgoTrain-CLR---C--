@@ -1,7 +1,6 @@
 # 🚆 AlgoTrain
 ### *Seamless Journeys, Smart Solutions.*
 
-![Project Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge) ![Version](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge&logo=c%2B%2B) ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows)
 
 ---
 
@@ -51,6 +50,4 @@ The **Customer Application** goes beyond simple booking to provide a holistic tr
 ---
 
 
-<p align="center">
-  <i>Developed with ❤️ for the Data Structure Final Project</i>
-</p>
+
